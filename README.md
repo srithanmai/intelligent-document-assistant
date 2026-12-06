@@ -1,6 +1,12 @@
-# Intelligent Document Assistant
+# Intelligent PDF Chat Assistant
 
-An AI-powered document assistant that allows users to upload PDF documents and ask questions about their content. The application uses Retrieval-Augmented Generation (RAG) to retrieve relevant information and generate accurate answers using an AI model.
+An AI-powered document assistant that allows users to upload PDF documents and ask multiple questions about their content. Built using Retrieval-Augmented Generation (RAG).
+
+## 🚀 Live Demo
+
+**Try the application here:**
+
+[Open Intelligent PDF Chat Assistant](https://intelligent-pdf-chat-assistant.streamlit.app/)
 
 ## Features
 
@@ -27,13 +33,11 @@ An AI-powered document assistant that allows users to upload PDF documents and a
 
 ```text
 intelligent-document-assistant/
-│
 ├── app.py
 ├── requirements.txt
 ├── .env
 ├── .gitignore
 ├── README.md
-│
 └── data/
 ```
 
@@ -42,7 +46,7 @@ intelligent-document-assistant/
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/srithanmai/intelligent-document-assistant.git
 ```
 
 ### 2. Open the project folder
@@ -79,9 +83,7 @@ Create a `.env` file in the project folder and add:
 GROQ_API_KEY=your_groq_api_key
 ```
 
-Replace the placeholder with your own Groq API key.
-
-**Important:** Never upload your `.env` file or share your API key publicly.
+Replace the placeholder with your own Groq API key. Never upload your `.env` file to GitHub.
 
 ### 7. Run the application
 
@@ -95,9 +97,9 @@ streamlit run app.py
 2. The application extracts text from the PDF.
 3. The extracted text is divided into smaller chunks.
 4. Hugging Face generates embeddings for the text chunks.
-5. FAISS stores the embeddings and retrieves relevant information.
-6. Groq AI generates answers based on the retrieved document content.
-7. Streamlit displays the answers in an interactive chat interface.
+5. FAISS retrieves relevant information based on the user's question.
+6. Groq AI generates answers using the retrieved document content.
+7. Streamlit displays answers in an interactive chat interface.
 
 ## Future Improvements
 
@@ -109,3 +111,8 @@ streamlit run app.py
 ## Author
 
 Developed as an AI and Data Science portfolio project.
+
+## Links
+
+- **Live Application:** https://intelligent-pdf-chat-assistant.streamlit.app/
+- **GitHub Repository:** https://github.com/srithanmai/intelligent-document-assistant
